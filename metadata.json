@@ -1,0 +1,6 @@
+{
+  "name": "Siber Polis AI",
+  "description": "LeleSoftware Siber Polis AI v2.0.0 — T.C. mevzuatına uyumlu yapay zeka destekli dolandırıcılık tespit, IOC/URL analizi, KVKK maskeleme ve SHA-256 adli delil kasası.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

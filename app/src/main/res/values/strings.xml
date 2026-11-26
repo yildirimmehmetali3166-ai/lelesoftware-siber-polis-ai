@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Siber Polis AI</string>
+    <string name="brand_header_title">LeleSoftware — Siber Polis AI</string>
+    <string name="brand_header_subtitle">LeleSoftware Gururla Sunar · v2.0.0</string>
+    <string name="brand_logo_desc">LeleSoftware Kurumsal Logosu (Değiştirmek için dokunun)</string>
+    <string name="tab_analyzer">Tehdit Analizi</string>
+    <string name="tab_report">İhbar Merkezi</string>
+    <string name="tab_vault">Delil Kasası</string>
+    <string name="action_self_test">Sistem Öz-Tanılama (Self-Test)</string>
+    <string name="action_train_model">Modeli Eğit</string>
+    <string name="legal_footer_brand">© LeleSoftware — Siber Polis AI v2.0.0</string>
+    <string name="legal_footer_disclaimer">Bu araç yalnızca savunma, ön analiz ve resmi başvuru taslağı hazırlama amaçlıdır. Kamu portallarına izinsiz otomatik gönderim yapmaz; resmi başvuru öncesi insan onayı gerektirir.</string>
+</resources>
